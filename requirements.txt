@@ -1,0 +1,13 @@
+# AI Financial Analyst - Dependencies
+crewai
+crewai-tools
+ddgs
+chromadb
+requests
+pandas
+yfinance
+streamlit
+plotly
+matplotlib
+seaborn
+
